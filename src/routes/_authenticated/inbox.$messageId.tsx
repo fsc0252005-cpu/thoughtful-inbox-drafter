@@ -229,6 +229,7 @@ function ReplyEditor({ messageId, draft }: { messageId: string; draft: DraftDTO 
 
   const busy = generate.isPending || save.isPending || send.isPending || discard.isPending;
   const inGmail = saved?.status === "in_gmail" && !dirty;
+  const sentBefore = saved?.status === "in_gmail";
 
   const generateButton = (onClick?: () => void) => (
     <Button
