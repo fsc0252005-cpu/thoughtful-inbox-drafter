@@ -14,7 +14,108 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      app_owners: {
+        Row: {
+          claimed_at: string
+          singleton: boolean
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          claimed_at?: string
+          singleton?: boolean
+          user_id: string
+        }
+        Update: {
+          claimed_at?: string
+          singleton?: boolean
+          user_id?: string
+        }
+        Relationships: []
+      }
+      reply_drafts: {
+        Row: {
+          body: string
+          created_at: string
+          from_email: string
+          from_name: string
+          gmail_draft_id: string | null
+          gmail_message_id: string
+          gmail_thread_id: string
+          id: string
+          instructions: string
+          received_at: string | null
+          snippet: string
+          status: string
+          subject: string
+          tone: string
+          updated_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          body?: string
+          created_at?: string
+          from_email?: string
+          from_name?: string
+          gmail_draft_id?: string | null
+          gmail_message_id: string
+          gmail_thread_id: string
+          id?: string
+          instructions?: string
+          received_at?: string | null
+          snippet?: string
+          status?: string
+          subject?: string
+          tone?: string
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          body?: string
+          created_at?: string
+          from_email?: string
+          from_name?: string
+          gmail_draft_id?: string | null
+          gmail_message_id?: string
+          gmail_thread_id?: string
+          id?: string
+          instructions?: string
+          received_at?: string | null
+          snippet?: string
+          status?: string
+          subject?: string
+          tone?: string
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
+      writing_preferences: {
+        Row: {
+          default_tone: string
+          signature: string
+          updated_at: string
+          user_id: string
+          writing_notes: string
+        }
+        ComputedFields: never
+        Insert: {
+          default_tone?: string
+          signature?: string
+          updated_at?: string
+          user_id: string
+          writing_notes?: string
+        }
+        Update: {
+          default_tone?: string
+          signature?: string
+          updated_at?: string
+          user_id?: string
+          writing_notes?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
